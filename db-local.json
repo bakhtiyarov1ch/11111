@@ -1,0 +1,54 @@
+{
+  "users": [
+    {
+      "id": 1782116976472,
+      "email": "admin@dna.local",
+      "password": "$2a$10$roz0EBMNsLK..CagCkgkPOLGeHROZ/w7ZnFyS1Xi5tBsF/0CXdXIC",
+      "role": "admin",
+      "name": "Administrator",
+      "photo_url": null,
+      "created_at": "2026-06-22T08:29:36.285Z"
+    },
+    {
+      "id": 1782117068775,
+      "created_at": "2026-06-22T08:29:47.400Z",
+      "email": "ogabek1407@gmail.com",
+      "password": "$2a$10$P7tjRpXwnzTpyrBryQchgu2tyvTAI7sMl.SoyY1rnoYQsrdHJUc/q",
+      "role": "user"
+    },
+    {
+      "id": 1782117031807,
+      "created_at": "2026-06-22T08:30:21.624Z",
+      "email": "Agabek1407@gmail.com",
+      "password": "$2a$10$6SDNSKLZX0/4TJj/EESEhO5wGCJaBlER73E3rKWlFhY/ShnntTryq",
+      "role": "user"
+    }
+  ],
+  "alignments": [
+    {
+      "id": 1782117929459,
+      "created_at": "2026-06-22T08:43:50.392Z",
+      "user_id": 1782117068775,
+      "type": "needleman-wunsch",
+      "sequence_a": "ATGCATTCGGA",
+      "sequence_b": "ATGCGTTCGAA",
+      "score": 16,
+      "result": {
+        "score": 16,
+        "alignedA": "ATGCATTCGGA",
+        "alignedB": "ATGCGTTCGAA",
+        "type": "needleman-wunsch",
+        "sequenceA": "ATGCATTCGGA",
+        "sequenceB": "ATGCGTTCGAA",
+        "analysis": {
+          "matches": 9,
+          "mismatches": 2,
+          "gaps": 0,
+          "identity": 82,
+          "gcContent": 45
+        }
+      }
+    }
+  ],
+  "activities": []
+}

@@ -1,0 +1,78 @@
+.main {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 2rem;
+}
+
+.card {
+  width: min(100%, 1100px);
+  padding: 2rem;
+  border-radius: 28px;
+  background: rgba(15, 23, 42, 0.94);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+}
+
+.title {
+  margin-top: 0;
+}
+
+.section {
+  margin-top: 1.5rem;
+}
+
+.filterRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1rem;
+  align-items: center;
+}
+
+.filterInput,
+.filterSelect {
+  padding: 0.85rem 1rem;
+  border-radius: 16px;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  background: rgba(255, 255, 255, 0.05);
+  color: #f8fafc;
+}
+
+.filterInput {
+  flex: 1;
+  min-width: 220px;
+}
+
+.filterSelect {
+  width: min(240px, 100%);
+}
+
+.filterDate {
+  padding: 0.85rem 1rem;
+  border-radius: 16px;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  background: rgba(255, 255, 255, 0.05);
+  color: #f8fafc;
+  min-width: 180px;
+}
+
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.headerCell,
+.cell {
+  padding: 0.95rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.headerCell {
+  background: rgba(148, 163, 184, 0.08);
+}
+
+.row:hover {
+  background: rgba(99, 102, 241, 0.07);
+}
